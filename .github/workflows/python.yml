@@ -31,6 +31,9 @@ jobs:
           python -m pip install --upgrade pip
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
-      # Ejecuta la aplicación
+      - name: Ejecutar pruebas
+        run: python -m unittest discover -s tests -v
+
+      # Ejecuta la aplicación enviando los dos números que pide el programa
       - name: Ejecutar aplicación
-        run: python main.py
+        run: printf "8\n2\n" | python main.py
