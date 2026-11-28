@@ -22,7 +22,13 @@ class MainTests(unittest.TestCase):
 
         self.assertEqual(
             output.getvalue().splitlines(),
-            ["Suma: 12", "Resta: 6", "Multiplicación: 27", "División: 3"],
+            [
+                "Suma: 12",
+                "Resta: 6",
+                "Multiplicación: 27",
+                "División: 3",
+                "Gracias por usar la calculadora",
+            ],
         )
 
     def test_reports_division_by_zero(self) -> None:
@@ -37,6 +43,7 @@ class MainTests(unittest.TestCase):
                 "Resta: 9",
                 "Multiplicación: 0",
                 "División: no es posible dividir entre cero",
+                "Gracias por usar la calculadora",
             ],
         )
 

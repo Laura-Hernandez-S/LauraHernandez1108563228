@@ -25,6 +25,7 @@ def main() -> None:
         print("División: no es posible dividir entre cero")
     else:
         print(f"División: {division:g}")
+    print("Gracias por usar la calculadora")
 
 
 if __name__ == "__main__":
